@@ -1,7 +1,8 @@
-Helo
+# Welcome to Pumba wiki
+All documentation will follow in english. All technical documentation of this project will be documented at gitHub. If necessary (mandatory for the TDDC88 course) the documentation will be transformed into word files, docs files or pdf.   
 
-Welcome to the project_TBD wiki!
+## General 
+This project is a part of the course TDDC88. For more informations concerning the project related work, see following links:
+* [Pumba Drive](https://drive.google.com/drive/folders/1pE6O4DFvQJ4ZtRDvh9FVjXNcjocNNIWd)
+* [Course website](https://www.ida.liu.se/~TDDC88/project/index.en.shtml)
 
-Hello hello
-
-[google](https://www.google.se/)
