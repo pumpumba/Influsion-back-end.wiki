@@ -18,7 +18,7 @@ If you use the Windows 10 Linux Subsystem, make sure that you stand in a folder 
 This is what it could look like after getting started:
 [Getting started MacOS](readme_files/Gettingstartedmac.png)
 
-# Docker
+# Docker (Currently only set up for back-end)
 
 ## Installation of Docker
 
@@ -41,6 +41,6 @@ Make sure to choose a linux container environment during installation (standard)
 3. To run the server, enter `docker-compose up --build`. This will build the container and then run it in the foreground of the terminal. You can add the command `-d` which runs it detached so you can continue using the terminal for other use.
 4. Navigate to [localhost](http://localhost) if you are using Docker Desktop. If you are using Docker toolbox your host IP will probably differ, but will be specified when starting the server.
 
-# Running Program live
-The program could be found at the link
-* [Link to live version](http://13.93.37.179/)
+# Live URLs
+* [Link to front-end client](http://13.93.37.179/)
+* [Link to back-end server](http://40.127.101.155/)
