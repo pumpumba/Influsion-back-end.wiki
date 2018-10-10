@@ -26,6 +26,7 @@ The current version is only supported to at least provide the popular feed. This
 * Offset = 0, or can be whatever value you want, won’t do anything now.
 * Limit = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each popular influencer. At the moment we have 5 so specifying 10 will give you 50 tweets.
 
+## Example Inputs and Outputs and their descriptions
 
 | Call| Description | Example output|
 | --- | --- | --- |
