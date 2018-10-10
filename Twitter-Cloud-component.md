@@ -4,13 +4,13 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 
 Explanation for the call components:
 
-In general there is four inputs for the requests:
--          Asset type: what kind of content you want, e.g. tweet, video, picture, etc.
--          Filter type: what kind of filter do you want to use to select your content, e.g. via username, geographic location, search, hashtag, etc.
--          Filter value: the actual value of your filtration, e.g. “elonmusk”, “Sweden”, “swag” etc.
--          Context: Is a special variable that exists to provide special context, e.g. if you are on a channel on youtube you might want to specify “current channel” as context, this way it will only provide content from the current channel. This hasn’t been implemented yet.
--          Offset: Is a variable to specify where to begin, e.g. if you have the most trending list but want to load the next 30 trending content after seeing the first 30 trending the offset will be 30.
--          Limit: Is a variable that specifies how much of a content you want, e.g. 10 tweets from every influencer or 30 tweets from a single one.
+In general there is six inputs for the requests:
+* Asset type: what kind of content you want, e.g. tweet, video, picture, etc.
+* Filter type: what kind of filter do you want to use to select your content, e.g. via username, geographic location, search, hashtag, etc.
+* Filter value: the actual value of your filtration, e.g. “elonmusk”, “Sweden”, “swag” etc.
+* Context: Is a special variable that exists to provide special context, e.g. if you are on a channel on youtube you might want to specify “current channel” as context, this way it will only provide content from the current channel. This hasn’t been implemented yet.
+* Offset: Is a variable to specify where to begin, e.g. if you have the most trending list but want to load the next 30 trending content after seeing the first 30 trending the offset will be 30.
+* Limit: Is a variable that specifies how much of a content you want, e.g. 10 tweets from every influencer or 30 tweets from a single one.
 There is currently 4 routes in the Cloud Component, these are:
 /health: exists just to check if you get a connection. Is a GET request.
 /filters: enables you to check what inputs are available for the filterType and assetType that you provide in the input. Is a GET request.
