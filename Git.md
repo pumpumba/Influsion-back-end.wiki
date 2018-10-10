@@ -1,2 +1,2 @@
 # How to get started with Git
-[Link to Drive](https://docs.google.com/document/d/1KEurOJA_R_IxKpOix_W4lpDRukAQleoijYBqteA1NwI/edit)
+[ target="_blank" Link to Drive](https://docs.google.com/document/d/1KEurOJA_R_IxKpOix_W4lpDRukAQleoijYBqteA1NwI/edit)
