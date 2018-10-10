@@ -16,7 +16,16 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 * **/content**: The function that actually gives you content by using the inputs that you have provided. This is a POST request. You can provide the following in the body of the request: assetType[], filterType[], filterValue, context, offset, limit. You only need to provide assetType and filterType, the rest are optional though filterValue is highly recommended. Where assetType and filterType are arrays of strings. At this current version it will only be able to read and make a response of the first element of these arrays.
 * **/search**: A function that currently is not available and does nothing. Is supposed to be some sort of advanced search according to Zenterio.
 
-##Current version
+## Current version
+
+The current version is only supported to at least provide the popular feed. This is done by specifying to the POST  /content request:
+* assetType = [‘tweet’]
+* filterType = [‘user’]
+* filterValue = [‘Popular’]
+* Context = “”, or can be whatever value you want, it wont do anything.
+* Offset = 0, or can be whatever value you want, won’t do anything now.
+* Limit = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each popular influencer. At the moment we have 5 so specifying 10 will give you 50 tweets.
+
 
 | Call| Description | Example output|
 | --- | --- | --- |
