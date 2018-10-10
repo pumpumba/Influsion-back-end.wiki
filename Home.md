@@ -6,8 +6,8 @@ This project is a part of the course TDDC88. For more informations concerning th
 * [Pumba Drive](https://drive.google.com/drive/folders/1pE6O4DFvQJ4ZtRDvh9FVjXNcjocNNIWd)
 * [Course website](https://www.ida.liu.se/~TDDC88/project/index.en.shtml)
 * [Code standards](https://github.com/pumpumba/Influsion-back-end/wiki/Code-standards)
-* [Getting started with Git](https://github.com/pumpumba/Influsion-back-end/wiki/Git)
 * [Getting started with Docker](https://github.com/pumpumba/Influsion-back-end/wiki/Docker)
+* [Getting started with Git](https://github.com/pumpumba/Influsion-back-end/wiki/Git)
 * [Getting started with Node machines](https://github.com/pumpumba/Influsion-back-end/wiki/Node-machines)
 * [Getting started with Twitter Cloud component](https://github.com/pumpumba/Influsion-back-end/wiki/Twitter-Cloud-component)
 
