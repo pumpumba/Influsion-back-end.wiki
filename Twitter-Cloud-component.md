@@ -16,6 +16,8 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 * **/content**: The function that actually gives you content by using the inputs that you have provided. This is a POST request. You can provide the following in the body of the request: assetType[], filterType[], filterValue, context, offset, limit. You only need to provide assetType and filterType, the rest are optional though filterValue is highly recommended. Where assetType and filterType are arrays of strings. At this current version it will only be able to read and make a response of the first element of these arrays.
 * **/search**: A function that currently is not available and does nothing. Is supposed to be some sort of advanced search according to Zenterio.
 
+##Current version
+
 | Call| Description | Example output|
 | --- | --- | --- |
 | /twitter/health| Returns OK if you got connection| HTTP 200 OK code|
