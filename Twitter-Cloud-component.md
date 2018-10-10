@@ -19,12 +19,12 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 ## Current version
 
 The current version is only supported to at least provide the popular feed. This is done by specifying to the POST  /content request:
-* assetType = [‘tweet’]
-* filterType = [‘user’]
-* filterValue = [‘Popular’]
-* Context = “”, or can be whatever value you want, it wont do anything.
-* Offset = 0, or can be whatever value you want, won’t do anything now.
-* Limit = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each popular influencer. At the moment we have 5 so specifying 10 will give you 50 tweets.
+* **assetType** = [‘tweet’]
+* **filterType** = [‘user’]
+* **filterValue** = [‘Popular’]
+* **Context** = “”, or can be whatever value you want, it wont do anything.
+* **Offset** = 0, or can be whatever value you want, won’t do anything now.
+* **Limit** = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each popular influencer. At the moment we have 5 so specifying 10 will give you 50 tweets.
 
 ## Example Inputs and Outputs and their descriptions
 
