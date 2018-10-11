@@ -26,6 +26,19 @@ The current version is only supported to at least provide the popular feed. This
 * **Offset** = 0, or can be whatever value you want, won’t do anything now.
 * **Limit** = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each popular influencer. At the moment we have 5 so specifying 10 will give you 50 tweets.
 
+# twitter/content POST request with Postman
+1. Create a Request.
+2. Change to POST
+3. Enter http://40.127.101.155/twitter/content in the URL
+4. Go to Body
+5. Change to x-www-form-urlencoded
+6. Enter following keys: filterType[0], assetType[0], filterValue, context, limit and offset.
+7. filterType[0] should have value: user, assetType[0] should have value: tweet
+8. filterValue can either have value 'Popular' which gives the popular feed, any other value will make it search for a specific user.
+9. Limit specifies how much of the content you want.
+10. Offset and context does nothing at this point.
+
+
 ## Example Inputs and Outputs and their descriptions
 
 | Call| Description | Example output|
