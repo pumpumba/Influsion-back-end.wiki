@@ -18,7 +18,7 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 
 ## Current version
 
-The current version is only supported to at least provide the popular feed. This is done by specifying to the POST  /content request:
+The current version is only supported to at least provide the popular feed. This is done by specifying to the POST  /content request(http://40.127.101.155/twitter/content):
 * **assetType** = [‘tweet’]
 * **filterType** = [‘user’]
 * **filterValue** = [‘Popular’]
