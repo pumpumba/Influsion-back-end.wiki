@@ -76,8 +76,8 @@ request(options, function (error, response, body) {\
         "tweet_favorite_count": 93044,\
         "tweet_retweet_count": 18185,\
         "tweet_created_at": "Fri Oct 12 01:51:01 +0000 2018",\
-        "tweet_hashtags": [],\
-        "tweet_media": []\
+        "tweet_hashtags": ["LEMONADE"],\
+        "tweet_media": ["http://pbs.twimg.com/media/Cgxa_INW4AAGBxz.jpg"]\
     }\
 ]
 ## Example Inputs and Outputs and their descriptions
