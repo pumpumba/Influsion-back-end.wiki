@@ -38,7 +38,48 @@ The current version is only supported to at least provide the popular feed. This
 9. Limit specifies how much of the content you want.
 10. Offset and context does nothing at this point.
 
+## Example request in NodeJS of twitter/content POST request:
+var request = require("request");
 
+var options = { method: 'POST',
+  url: 'http://192.168.99.100/twitter/content',
+  headers: 
+   { 'Postman-Token': '02bb61bd-bf78-443f-83f7-2f2119d5c73d',
+     'cache-control': 'no-cache',
+     'Content-Type': 'application/x-www-form-urlencoded' },
+  form: 
+   { 'filterType[0]': 'user',
+     'assetType[0]': 'tweet',
+     filterValue: 'Popular',
+     limit: '5' } };
+
+request(options, function (error, response, body) {
+  if (error) throw new Error(error);
+
+  console.log(body);
+});
+
+## Output of twitter/content POST request example:
+[
+    {
+        "platform": "Twitter",
+        "user_id": 813286,
+        "user_url": "https://twitter.com/BarackObama",
+        "user_name": "Barack Obama",
+        "user_screen_name": "BarackObama",
+        "user_followers_count": 103258705,
+        "user_verified": true,
+        "user_profile_image_url": "http://pbs.twimg.com/profile_images/822547732376207360/5g0FC8XX.jpg",
+        "tweet_id": "1050564463907270656",
+        "tweet_text": "America is always at our best when we look out for each other. Please do what you can to help people recover and re… ",
+        "tweet_url": "https://twitter.com/BarackObama/status/1050564463907270656",
+        "tweet_favorite_count": 93044,
+        "tweet_retweet_count": 18185,
+        "tweet_created_at": "Fri Oct 12 01:51:01 +0000 2018",
+        "tweet_hashtags": [],
+        "tweet_media": []
+    }
+]
 ## Example Inputs and Outputs and their descriptions
 
 | Call| Description | Example output|
