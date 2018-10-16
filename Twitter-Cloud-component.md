@@ -60,7 +60,7 @@ request(options, function (error, response, body) {
 });'
 
 ## Output of twitter/content POST request example:
-`[
+``[
     {
         "platform": "Twitter",
         "user_id": 813286,
@@ -79,7 +79,7 @@ request(options, function (error, response, body) {
         "tweet_hashtags": [],
         "tweet_media": []
     }
-]'
+]`hello`
 ## Example Inputs and Outputs and their descriptions
 
 | Call| Description | Example output|
