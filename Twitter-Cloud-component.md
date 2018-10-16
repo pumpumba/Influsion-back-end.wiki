@@ -39,7 +39,7 @@ The current version is only supported to at least provide the popular feed. This
 10. Offset and context does nothing at this point.
 
 ## Example request in NodeJS of twitter/content POST request:
-var request = require("request");
+'var request = require("request");
 
 var options = { method: 'POST',
   url: 'http://192.168.99.100/twitter/content',
@@ -57,10 +57,10 @@ request(options, function (error, response, body) {
   if (error) throw new Error(error);
 
   console.log(body);
-});
+});'
 
 ## Output of twitter/content POST request example:
-[
+`[
     {
         "platform": "Twitter",
         "user_id": 813286,
@@ -79,7 +79,7 @@ request(options, function (error, response, body) {
         "tweet_hashtags": [],
         "tweet_media": []
     }
-]
+]'
 ## Example Inputs and Outputs and their descriptions
 
 | Call| Description | Example output|
