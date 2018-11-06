@@ -20,9 +20,9 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 
 POST  /content request(http://40.127.101.155/twitter/content):
 * **assetType** = [‘tweet’, 'youtube video', 'Instagram post', 'all']"
-* **filterType** = [‘user id’, 'influencer id', 'popular', 'update']
-* **filterValue for user id** = ['<'user id here'>']
-* **filterValue for influencer id** = ['<[influencer id, user id]>']
+* **filterType** = [‘user’, 'influencer', 'popular', 'update']
+* **filterValue for user** = ['<'user id here'>']
+* **filterValue for influencer** = ['<[influencer id, user id]>']
 * **filterValue for update** = ['<'user id here'>']
 * **filterValue for popular** = ['<'user id here'>']
 * **Context** = “”, or can be whatever value you want, it wont do anything.
