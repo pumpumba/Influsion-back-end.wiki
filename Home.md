@@ -12,5 +12,5 @@ This project is a part of the course TDDC88. For more informations concerning th
 * [Getting started with Git](https://github.com/pumpumba/Influsion-back-end/wiki/Git)
 * [Getting started with Node machines](https://github.com/pumpumba/Influsion-back-end/wiki/Node-machines)
 * [Getting started with Twitter Cloud component](https://github.com/pumpumba/Influsion-back-end/wiki/Twitter-Cloud-component)
-* [Getting started with Aggregate Cloud component](https://github.com/pumpumba/Influsion-back-end/wiki/Twitter-Cloud-component)
+* [Getting started with Aggregate Cloud component](https://github.com/pumpumba/Influsion-back-end/wiki/Aggregate-Cloud-Component)
 
