@@ -21,10 +21,10 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 POST  /content request(http://40.127.101.155/twitter/content):
 * **assetType** = [‘tweet’, 'youtube video', 'Instagram post', 'all']"
 * **filterType** = [‘user id’, 'influencer id', 'popular', 'update']
-* **filterValue for user id** = ['<user id here>']
+* **filterValue for user id** = ['<'user id here'>']
 * **filterValue for influencer id** = ['<[influencer id, user id]>']
-* **filterValue for update** = ['<user id here>']
-* **filterValue for popular** = ['<user id here>']
+* **filterValue for update** = ['<'user id here'>']
+* **filterValue for popular** = ['<'user id here'>']
 * **Context** = “”, or can be whatever value you want, it wont do anything.
 * **Offset** = 0, or can be whatever value you want, won’t do anything now.
 * **Limit** = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each influencer. 
