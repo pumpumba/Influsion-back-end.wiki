@@ -27,3 +27,5 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 |/db/get_all_info_infl |Get all the info related to an influencer based on their id. Should be used when an influencer is clicked after searched |influencer_id : id of the influencer. post_platform (optional) : if you only want posts from a specific platform, specify "twitter", "youtube" or "instagram" |Returns all the columns from the influencer, all his platformaccounts as json and all his/hers posts in json format as well |
 
 | /db/add_user_like | Adds a "like" to the post from the user | user_id and post_id | createSuccess = true or false  with error specification if false |
+
+| d| a|w |x |
