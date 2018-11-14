@@ -29,3 +29,5 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 | /db/add_user_like | Adds a "like" to the post from the user | user_id and post_id | createSuccess = true or false  with error specification if false |
 
 | d| a|w |x |
+
+|/db/login |Logs in the user. Returns true if the user matches a user in the database |username and password |If username and password matches something in the database, the user is returned and {loginSuccess : true}. If it does not match, it only returns {loginSuccess: false} |
