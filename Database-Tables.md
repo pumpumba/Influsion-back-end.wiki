@@ -1,0 +1,1 @@
+The database is an organized collection of data and contains tables. How the database is structured is presented below. 
