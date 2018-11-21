@@ -30,7 +30,7 @@ POST  /content request(http://40.127.101.155/aggregate/content):
 * **Offset** = 0, or can be whatever value you want, won’t do anything now.
 * **Limit** = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each influencer. 
 
-# twitter/content POST request with Postman
+# aggregate/content POST request with Postman
 1. Create a Request.
 2. Change to POST
 3. Enter http://40.127.101.155/aggregate/content in the URL
@@ -42,11 +42,11 @@ POST  /content request(http://40.127.101.155/aggregate/content):
 9. Limit specifies how much of the content you want.
 10. Offset and context does nothing at this point.
 
-## Example request in NodeJS of twitter/content POST request:
+## Example request in NodeJS of aggregate/content POST request:
 var request = require("request");
 
 var options = { method: 'POST',\
-  url: 'http://192.168.99.100/twitter/content',\
+  url: 'http://192.168.99.100/aggregate/content',\
   headers:\
    { 'Postman-Token': '02bb61bd-bf78-443f-83f7-2f2119d5c73d',\
      'cache-control': 'no-cache',\
