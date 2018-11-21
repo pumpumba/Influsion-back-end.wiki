@@ -18,7 +18,7 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 
 ## Current version
 
-POST  /content request(http://40.127.101.155/twitter/content):
+POST  /content request(http://40.127.101.155/aggregate/content):
 * **assetType** = [‘tweet’, 'youtube video', 'Instagram post', 'all']"
 * **filterType** = [‘user’, 'influencer', 'popular', 'update', 'update platform accounts']
 * **filterValue for user** = ['<'user id here'>']
