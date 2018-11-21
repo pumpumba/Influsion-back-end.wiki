@@ -84,7 +84,9 @@ request(options, function (error, response, body) {\
         "tweet_media": ["http://pbs.twimg.com/media/Cgxa_INW4AAGBxz.jpg"]\
     }\
 ]
+
 ## Example Inputs and Outputs and their descriptions
+### Important! Before POST requests can be made with /content, the database must be updated. This is done by setting filterType[0] to "update". 
 
 | Call| Description | Input | Example output|
 | --- | --- | --- | --- |
