@@ -21,6 +21,6 @@ In the database, the following tables could be found.
 |PLATFORMACCOUNT|The information of an account of an influencer on a specific platform| * INFLID - Reference to INFLUENCER, not null <br> * ACTNAME - Varchar, not null <br> * PLATFORM - PF, not null <br> * NRFLWRS - int <br> * MEMBERSINCE - Date <br> * ACTURL - Text <br> * IMGURL - Text <br> * VERIFIED - Boolean <br> * USERDESC - Text <br> * PLATFORMCONTENT - JSON <br> * Constraint - ??|
 |TVOPERATOR|??| * TVOPERATORID - Primary key <br> * TVOPERATORNAME - Varchar, not null, unique <br> * HASHEDPWD - varchar, not null|
 |TVOPERATORCONTENT|??| * ADID - Primary key <br> * TITLE - Varchar, not null <br> * TVOPERATORID - Reference to TVOPERATOR, not null <br> * STARTDATE - Timestamptz <br> * ENDDATE - Timestamtz|
-|LOCATION|??| * LOCATIONID - Primary key <br> * LOCATIONNAME - Varchar, not null <br> * LOCATIONTYPE - varchar, not null <br> * REGIONID - ?? <br> * COUNTRYID - ??|
+|PROMOTION|??| * PROMOTIONID - Primary key <br> * PROMOTIONNAME - Varchar, not null <br> * LOCATIONTYPE - varchar, not null <br> * REGIONID - ?? <br> * COUNTRYID - ??|
 
  
