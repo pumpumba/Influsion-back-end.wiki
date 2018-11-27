@@ -6,9 +6,9 @@ Get content from Twitter by providing API bearer token, asset type, filter type,
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
-|**consumerKey** |ODUfdisauPUdufsoUSF| Your Twitter consumer API key | False|
-|**consumerSecret** |ODUfdisauPUdufsoUSF| Your Twitter consumer API secret| False|
-|**accessToken** |ODUfdisauPUdufsoUSF| Your Twitter access API token| False|
-|**accessSecret** |ODUfdisauPUdufsoUSF| Your Twitter access API secret| False|
-|**bearerToken** |ODUfdisauPUdufsoUSF| Your Twitter Bearertoken API key| False|
+|**consumerKey** |ODUfdisauPUdufsoUSF| Your Twitter consumer API key | Either "bearerToken" or all of "consumerKey", "consumerSecret", accessToken AND accessSecret is required|
+|**consumerSecret** |ODUfdisauPUdufsoUSF| Your Twitter consumer API secret| Either "bearerToken" or all of "consumerKey", "consumerSecret", accessToken AND accessSecret is required|
+|**accessToken** |ODUfdisauPUdufsoUSF| Your Twitter access API token| Either "bearerToken" or all of "consumerKey", "consumerSecret", accessToken AND accessSecret is required|
+|**accessSecret** |ODUfdisauPUdufsoUSF| Your Twitter access API secret| Either "bearerToken" or all of "consumerKey", "consumerSecret", accessToken AND accessSecret is required|
+|**bearerToken** |ODUfdisauPUdufsoUSF| Your Twitter Bearertoken API key| Either "bearerToken" or all of "consumerKey", "consumerSecret", accessToken AND accessSecret is required|
 |**userScreenName** |elonmusk| The Twitter user screen name of person you want tweets from| True|
