@@ -4,4 +4,4 @@
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
-|**googleEmail** |SERVICE_ACCOUNT_NAME@PROJECT_ID.iam.gserviceaccount.com| The required google private service account email | True|
+|**googleEmail** |SERVICE_ACCOUNT_NAME @PROJECT_ID.iam.gserviceaccount.com| The required google private service account email | True|
