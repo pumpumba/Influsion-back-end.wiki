@@ -2,6 +2,8 @@
 
 ### getAccountInformation.js
 
+Get content from Youtube by providing Google email, Google private key, and a channel ID or channel name.
+
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
 |**googleEmail** |SERVICE_ACCOUNT_NAME @PROJECT_ID.iam.gserviceaccount.com| The required google private service account email | True|
@@ -9,6 +11,8 @@
 |**channelName** |Pewdiepie| The user name of the channel | True|
 
 ### getChannelYoutube.js
+
+Get content from Youtube by providing Google email, Google private key, and a channel ID or channel name.
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
@@ -18,6 +22,8 @@
 |**channelName** |Pewdiepie| The user name of the channel | Either channelID or channelName needs to be true|
 
 ### getChannelYoutubeVideos.js
+
+Get content from Youtube by providing Google email, Google private key, a channel ID or channel name, and a count of results.
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
