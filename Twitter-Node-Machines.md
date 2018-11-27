@@ -12,3 +12,32 @@ Get content from Twitter by providing API bearer token, asset type, filter type,
 |**accessSecret** |ODUfdisauPUdufsoUSF| Your Twitter access API secret| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
 |**bearerToken** |ODUfdisauPUdufsoUSF| Your Twitter Bearertoken API key| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
 |**userScreenName** |elonmusk| The Twitter user screen name of person you want tweets from| True|
+
+### getPopularTweets.js
+
+Get content from Twitter by providing API bearer token, asset type, filter type, filter value and context.
+
+| Input| Example| Description |Required |
+| --- | --- | --- |--- |
+|**consumerKey** |ODUfdisauPUdufsoUSF| Your Twitter consumer API key | Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**consumerSecret** |ODUfdisauPUdufsoUSF| Your Twitter consumer API secret| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**accessToken** |ODUfdisauPUdufsoUSF| Your Twitter access API token| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**accessSecret** |ODUfdisauPUdufsoUSF| Your Twitter access API secret| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**bearerToken** |ODUfdisauPUdufsoUSF| Your Twitter Bearertoken API key| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**userScreenName** |elonmusk| The Twitter user screen name of person you want tweets from| True|
+|**count** |20| The amount of recent tweets to be pulled from each influencer, these will then be sorted| False|
+
+### getUserTweets.js
+
+Get content from Twitter by providing API bearer token, asset type, filter type, filter value and context.
+
+| Input| Example| Description |Required |
+| --- | --- | --- |--- |
+|**consumerKey** |ODUfdisauPUdufsoUSF| Your Twitter consumer API key | Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**consumerSecret** |ODUfdisauPUdufsoUSF| Your Twitter consumer API secret| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**accessToken** |ODUfdisauPUdufsoUSF| Your Twitter access API token| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**accessSecret** |ODUfdisauPUdufsoUSF| Your Twitter access API secret| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**bearerToken** |ODUfdisauPUdufsoUSF| Your Twitter Bearertoken API key| Either "bearerToken" or **ALL** of "consumerKey", "consumerSecret", accessToken **AND** accessSecret is required|
+|**userScreenName** |elonmusk| The Twitter user screen name of person you want tweets from| True|
+|**count** |20| The amount of recent tweets to be pulled from each influencer, these will then be sorted| False|
+
