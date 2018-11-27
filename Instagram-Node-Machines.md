@@ -1,8 +1,10 @@
-## Instagram node machines and their descriptions
+# Instagram node machines and their descriptions
 
-### getAccountInformation.js
+## getAccountInformation.js
 
 Get content from Instagram by providing API access token, asset type, filter type, filter value and context.
+
+### Calls
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
@@ -10,9 +12,19 @@ Get content from Instagram by providing API access token, asset type, filter typ
 |**accessId** | 73264732487234723 | Your Instagram business account ID| True|
 |**screenName** |katyperry|The Instagram username of the person you want posts from | True|
 
-### getInstaPosts.js
+### Possible outputs
+
+| Output| Description |
+| --- | --- | 
+|**error** |Unexpected error occurred|
+|**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
+|**success** |Returns tweets from User|
+
+## getInstaPosts.js
 
 Get content from Instagram by providing API access token, asset type, filter type, filter value and context.
+
+### Calls
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
@@ -21,9 +33,19 @@ Get content from Instagram by providing API access token, asset type, filter typ
 |**screenName** |katyperry|The Instagram username of the person you want posts from | True|
 |**postCount** |20|The maximum amount of posts you want | True|
 
-### getPopularInstaPosts.js
+### Possible outputs
+
+| Output| Description |
+| --- | --- | 
+|**error** |Unexpected error occurred|
+|**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
+|**success** |Returns tweets from User|
+
+## getPopularInstaPosts.js
 
 Get content from Instagram by providing API access token, asset type, filter type, filter value and context.
+
+### Calls
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
@@ -31,3 +53,11 @@ Get content from Instagram by providing API access token, asset type, filter typ
 |**accessId** | 73264732487234723 | Your Instagram business account ID| True|
 |**screenName** |katyperry|The Instagram username of the person you want posts from | True|
 |**postCount** |20|The maximum amount of posts you want | True|
+
+### Possible outputs
+
+| Output| Description |
+| --- | --- | 
+|**error** |Unexpected error occurred|
+|**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
+|**success** |Returns tweets from User|
