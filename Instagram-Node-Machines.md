@@ -18,7 +18,7 @@ Get content from Instagram by providing API access token, asset type, filter typ
 | --- | --- | 
 |**error** |Unexpected error occurred|
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
-|**success** |Returns tweets from User|
+|**success** |Returns information about instagram account|
 
 ## getInstaPosts.js
 
@@ -39,7 +39,7 @@ Get content from Instagram by providing API access token, asset type, filter typ
 | --- | --- | 
 |**error** |Unexpected error occurred|
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
-|**success** |Returns tweets from User|
+|**success** |Returns posts from User|
 
 ## getPopularInstaPosts.js
 
@@ -60,4 +60,4 @@ Get content from Instagram by providing API access token, asset type, filter typ
 | --- | --- | 
 |**error** |Unexpected error occurred|
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
-|**success** |Returns tweets from User|
+|**success** |Returns posts from User|
