@@ -21,7 +21,7 @@ Get content from Twitter by providing API bearer token, asset type, filter type,
 | --- | --- | 
 |**error** |Unexpected error occurred|
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
-|**success** |Returns youtube videos from channel|
+|**success** |Returns tweets from User|
 
 
 ## getPopularTweets.js
@@ -46,7 +46,7 @@ Get content from Twitter by providing API bearer token, asset type, filter type,
 | --- | --- | 
 |**error** |Unexpected error occurred|
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
-|**success** |Returns youtube videos from channel|
+|**success** |Returns popular tweets from influencers|
 
 
 ## getUserTweets.js
@@ -71,5 +71,5 @@ Get content from Twitter by providing API bearer token, asset type, filter type,
 | --- | --- | 
 |**error** |Unexpected error occurred|
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
-|**success** |Returns youtube videos from channel|
+|**success** |Returns tweets from User|
 
