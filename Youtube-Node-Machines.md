@@ -4,13 +4,15 @@
 
 Get content from Youtube by providing Google email, Google private key, and a channel ID or channel name.
 
+### Calls
+
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
 |**googleEmail** |SERVICE_ACCOUNT_NAME@ PROJECT_ID.iam.gserviceaccount.com| The required google private service account email | True|
 |**googlePrivateKey** |vNIXE0xscrmjlyV-12Nj_BvUPaw=| The required google private service account key | True|
 |**channelName** |Pewdiepie| The user name of the channel | True|
 
-Possible outputs
+### Possible outputs
 
 ### getChannelYoutube.js
 
