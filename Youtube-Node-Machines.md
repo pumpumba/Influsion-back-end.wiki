@@ -14,6 +14,12 @@ Get content from Youtube by providing Google email, Google private key, and a ch
 
 ### Possible outputs
 
+| Output| Description |
+| --- | --- | 
+|**error** |Unexpected error occurred|
+|**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
+|**success** |Returns youtube videos from channel|
+
 ### getChannelYoutube.js
 
 Get content from Youtube by providing Google email, Google private key, and a channel ID or channel name.
