@@ -20,9 +20,11 @@ Get content from Youtube by providing Google email, Google private key, and a ch
 |**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
 |**success** |Returns youtube videos from channel|
 
-### getChannelYoutube.js
+## getChannelYoutube.js
 
 Get content from Youtube by providing Google email, Google private key, and a channel ID or channel name.
+
+### Calls
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
@@ -31,9 +33,19 @@ Get content from Youtube by providing Google email, Google private key, and a ch
 |**channelID** |UC-lHJZR3Gqxm24_Vd_AJ5Yw| The channel ID | Either channelID or channelName needs to be true|
 |**channelName** |Pewdiepie| The user name of the channel | Either channelID or channelName needs to be true|
 
-### getChannelYoutubeVideos.js
+### Possible outputs
+
+| Output| Description |
+| --- | --- | 
+|**error** |Unexpected error occurred|
+|**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
+|**success** |Returns youtube videos from channel|
+
+## getChannelYoutubeVideos.js
 
 Get content from Youtube by providing Google email, Google private key, a channel ID or channel name, and a count of results.
+
+### Calls
 
 | Input| Example| Description |Required |
 | --- | --- | --- |--- |
@@ -42,3 +54,11 @@ Get content from Youtube by providing Google email, Google private key, a channe
 |**channelID** |UC-lHJZR3Gqxm24_Vd_AJ5Yw| The channel ID | Either channelID or channelName needs to be true|
 |**channelName** |Pewdiepie| The user name of the channel | Either channelID or channelName needs to be true|
 |**count** |20|The maximum amount of videos you want. Is 5 as default and can max be 50 | False|
+
+### Possible outputs
+
+| Output| Description |
+| --- | --- | 
+|**error** |Unexpected error occurred|
+|**wrongOrNoKey** |Invalid or unprovided API key. All calls must have a key|
+|**success** |Returns youtube videos from channel|
