@@ -1,6 +1,6 @@
-## Youtube node machines and their descriptions
+# Youtube node machines and their descriptions
 
-### getAccountInformation.js
+## getAccountInformation.js
 
 Get content from Youtube by providing Google email, Google private key, and a channel ID or channel name.
 
@@ -9,6 +9,8 @@ Get content from Youtube by providing Google email, Google private key, and a ch
 |**googleEmail** |SERVICE_ACCOUNT_NAME@ PROJECT_ID.iam.gserviceaccount.com| The required google private service account email | True|
 |**googlePrivateKey** |vNIXE0xscrmjlyV-12Nj_BvUPaw=| The required google private service account key | True|
 |**channelName** |Pewdiepie| The user name of the channel | True|
+
+Possible outputs
 
 ### getChannelYoutube.js
 
