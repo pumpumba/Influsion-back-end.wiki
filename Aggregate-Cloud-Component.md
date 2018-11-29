@@ -21,9 +21,9 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 POST  /content request(http://40.127.101.155/aggregate/content):
 * **assetType** = [‘tweet’, 'youtube video', 'Instagram post', 'all']"
 * **filterType** = [‘user’, 'influencer', 'popular', 'update', 'update platform accounts']
-* **filterValue for user** = ['<'user id here'>']
+* **filterValue for user** = ['<[user id, TV operator id]>']
 * **filterValue for influencer** = ['<[influencer id, user id]>']
-* **filterValue for popular** = ['<'user id here'>']
+* **filterValue for popular** = ['<[user id, TV operator id]>']
 * **filterValue for update** = ['<'no input needed'>']
 * **filterValue for update platform accounts** = ['<'no input needed'>']
 * **Context** = “”, or can be whatever value you want, it wont do anything.
