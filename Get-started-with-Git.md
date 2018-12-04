@@ -1,16 +1,13 @@
 # How to get started with Git
-[Guide to Git](https://docs.google.com/document/d/1KEurOJA_R_IxKpOix_W4lpDRukAQleoijYBqteA1NwI/edit)
-
-# How to get started with Git
 
 ### This document will briefly explain how to set up Git on your computer, pull content from the directory and start coding. 
 ## Installation
 Start by downloading Git
-* On Windows (not recommended)
+* [On Windows (not recommended)](http://git-scm.com/download/win)
 * On Mac:
     * git --version. If you don’t have git installed, it will prompt you to install it. You will also be asked if you want to install Xcode Command Line Tools. Do it. 
-* Also available on Mac here
-* For Linux check this site
+* [Also available on Mac here](https://desktop.github.com/)
+* [For Linux check this site](https://git-scm.com/download/linux)
 
 ## Getting started
 Once you have Git installed you have to download the Git repository of Pumba. For this to work you must have a Github Account and the owner of the project needs to invite you. Once you have been invited you need to change directory to the folder you want to download the project to. Some useful commands to move around in folders using the terminal:
@@ -29,7 +26,7 @@ git clone https://github.com/pumpumba/project_TBD.git.
 * ALL THE CODING MUST BE DONE IN THE DEVELOPMENT BRANCH!
 
 This is how it can look once you have downloaded and installed everything: 
-Getting started MacOS
+[Getting started MacOS](https://github.com/pumpumba/project_TBD/blob/git_readme/readme_files/Gettingstartedmac.png)
 
 ## More commands
 git clone <address> - Clones down the project. Only has to be done once. 
