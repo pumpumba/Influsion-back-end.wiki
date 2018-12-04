@@ -29,17 +29,17 @@ This is how it can look once you have downloaded and installed everything:
 [Getting started MacOS](https://github.com/pumpumba/project_TBD/blob/git_readme/readme_files/Gettingstartedmac.png)
 
 ## More commands
-git clone <address> - Clones down the project. Only has to be done once. 
-git status – Look at what has been added for a commit. 
-git add <filename> -Adds a file for commit.
-git add -u – Adds all the files you have changed for a commit. Does NOT include files you have created or removed. 
-git commit – Commits the changes locally. 
-git push – Uploads your local commits. 
-git pull – Downloads commits.
-git diff – Lets you see what you have changed but not committed. 
-git checkout – Changes to another branch.
-git branch – Creates a branch.
-git stash – Removes your changes you have done locally. Can be used when you want to do a git pull but Git says you have made changes locally and you want to throw away what you have done locally. 
+* git clone <address> - Clones down the project. Only has to be done once. 
+* git status – Look at what has been added for a commit. 
+* git add <filename> -Adds a file for commit.
+* git add -u – Adds all the files you have changed for a commit. Does NOT include files you have created or removed. 
+* git commit – Commits the changes locally. 
+* git push – Uploads your local commits. 
+* git pull – Downloads commits.
+* git diff – Lets you see what you have changed but not committed. 
+* git checkout – Changes to another branch.
+* git branch – Creates a branch.
+* git stash – Removes your changes you have done locally. Can be used when you want to do a git pull but Git says you have made changes locally and you want to throw away what you have done locally. 
 
 There are more commands. Look at this PDF for more info: https://education.github.com/git-cheat-sheet-education.pdf
 
