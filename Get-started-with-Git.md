@@ -8,7 +8,7 @@
 Start by downloading Git
 * On Windows (not recommended)
 * On Mac:
-* * git --version. If you don’t have git installed, it will prompt you to install it. You will also be asked if you want to install Xcode Command Line Tools. Do it. 
+    * git --version. If you don’t have git installed, it will prompt you to install it. You will also be asked if you want to install Xcode Command Line Tools. Do it. 
 * Also available on Mac here
 * For Linux check this site
 
