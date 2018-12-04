@@ -17,12 +17,12 @@ Once you have Git installed you have to download the Git repository of Pumba. Fo
 * ls stands for “list” and lists all the files and folders available in the current directory
 * mkdir followed by a name will create a new folder with that name in your current directory. 
 Ex: 
-* * “mkdir repos” will create a folder named pumba in your current directory. 
+    * “mkdir repos” will create a folder named pumba in your current directory. 
 * cd stands for “change directory” and is followed by either the name of the directory 
 you wish you change to, or .. (two dots) to jump out one step. 
 Ex:
-* * “cd repos” will change folders into the pumba folder. 
-* * “cd ..” will change folders outwards. If you are in /Desktop/repos and use [cd ..] you will change to Desktop.
+    * “cd repos” will change folders into the pumba folder. 
+    * “cd ..” will change folders outwards. If you are in /Desktop/repos and use [cd ..] you will change to Desktop.
 
 * Next you need to clone down the project using the following command: 
 git clone https://github.com/pumpumba/project_TBD.git. 
