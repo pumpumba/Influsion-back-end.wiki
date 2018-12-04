@@ -34,3 +34,6 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 |GET /db/get_most_followed_influencers|Get the most followed influencers|limit : specifies how many you want|A list of influencers ordered by the amount of followers|
 |POST /db/add_ad_click|Insert an ad click, i.e., that a user has clicked an ad|user_id : id of user who clicked, ad_id : id of advertisement|insertionSuccess true or false and indication of how many rows were inserted|
 |GET /db/get_avg_age_usrs_click|Get the average age of users who has clicked a specific post|ad_id : id of the specific ad|retrieveSuccess true or false and AVGAGE|
+|GET /db/get_top_clicked_influencers|Returns the ten most clicked influencers in the database|(optional) limit : specifies how many you want|Returns a list with the ten most clicked influencers|
+|GET /db/get_most_followed_users_clicked_promo|Returns the *limit* most followed influencers of all the users who has clicked on a specific advertisement post|limit : specifies how many influencers you want. ad_id : specifies the id of the specific tvoperator ad one wants statistics for|Returns a list with the amount defined in *limit*|
+|GET /db/get_visits_over_time_for_ad|Returns the number of visits over time on a daily basis for a specific ad|ad_id : id of the specific ad to check visit history of|Returns the number of visits|
