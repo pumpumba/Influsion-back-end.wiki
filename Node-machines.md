@@ -1,7 +1,4 @@
 # How to get started with Node machines
-[Guide to Node Machines](https://docs.google.com/document/d/15zAkvL-tM-Ne0GChuTKEKZ9maDd7ENyY2w5jOPjD7sg/edit)
-
-# How to get started with Node machines
 
 ### This document will briefly explain how to turn your API into a node machine pack. It will include steps like registering for npm(to upload packs) and how to connect which inputs to where in order to get a correct response out of your node machine.
 
