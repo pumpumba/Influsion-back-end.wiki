@@ -29,7 +29,7 @@ This is how it can look once you have downloaded and installed everything:
 [Getting started MacOS](https://github.com/pumpumba/project_TBD/blob/git_readme/readme_files/Gettingstartedmac.png)
 
 ## More commands
-* git clone <address> - Clones down the project. Only has to be done once. 
+* git clone (&gt;) <address> - Clones down the project. Only has to be done once. 
 * git status – Look at what has been added for a commit. 
 * git add <filename> -Adds a file for commit.
 * git add -u – Adds all the files you have changed for a commit. Does NOT include files you have created or removed. 
