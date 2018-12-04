@@ -1,14 +1,11 @@
 # How to get started with Docker
-[Guide to Docker](https://docs.google.com/document/d/16bPpA6zHCQNS5Hr2g0pJvKcYEpxYJ70APbD19jtYnkM/edit#heading=h.2z07sr8mxfyz)
-
-# How to get started with Docker
 ### This document will briefly explain how to set up Docker and create a build to be able to develop. It will include steps like “navigate to a folder”, if you don’t know how to do that, check the similar guide “How to get started with Git”
 ## Installation
 Start by downloading Docker through one of the links below. To find out which version of Windows you have, open the settings/inställningar menu. Click System. Click About/Om. Scroll down to Windows specifications/Windows-specifikationer. there it should be specified if you’re running windows 10 pro, windows 10 home, or an older version. To find out what version of MacOS you are running, follow this guide: https://support.apple.com/en-gb/HT201260. After you know your OS version, download an appropriate version of Docker.
-* Windows 10 Professional or Enterprise 64-bit
-* Mac OS Yosemite 10.10.3 or above
-* Docker Toolbox for other Windows or OSX versions
-* Other operating systems
+* [Windows 10 Professional or Enterprise 64-bit](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+* [Mac OS Yosemite 10.10.3 or above](https://store.docker.com/editions/community/docker-ce-desktop-mac)
+* [Docker Toolbox for other Windows or OSX versions](https://docs.docker.com/toolbox/overview/)
+* [Other operating systems](https://store.docker.com/search?type=edition&offering=community)
 Make sure to choose a linux container environment during installation (standard). Everything else should also be left to standard settings. After installation you are good to go.
 ## Using Docker
 1. Start a terminal on your computer. If you are using Docker Toolbox, start the docker terminal included in the installation.
