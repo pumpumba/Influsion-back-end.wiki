@@ -39,5 +39,13 @@ The URL for the Node Machine is  "http://40.127.101.155/"
 |GET /db/get_visits_over_time_for_ad|Returns the number of visits over time on a daily basis for a specific ad|ad_id : id of the specific ad to check visit history of|Returns the number of visits|
 |POST /db/exclude_influencer|Excludes an influencer from the popular feed|influencerId|createSuccess true or false|
 |POST /db/promote_post_popular|Promotes a post to the popular feed|postid|promoteSuccess true or false|
+|GET /db/list_all_excluded_influencers|Lists all excluded influencers|-|retrieveSuccess true or false|
+|POST /db/remove_promote_tag_post_popular|Makes a promoted in popular post not promoted in popular feed|postid|removePromoteSuccess true or false|
+|POST /db/remove_promote_tag_post_following|Makes a promoted in followingr post not promoted in following feed|postid|removePromoteSuccess true or false|
+|GET /db/list_all_promoted_posts|Lists all posts that are promoted|-|retrieveSuccess true or false|
+|POST /db/promote_influencer|Makes a influencer promoted so that its posts are promoted|influencerId|createSuccess true or false|
+|GET /db/list_all_promoted_influencers|Makes a promoted influencer not promoted|influencerId|retrieveSuccess true or false|
+|POST /db/remove_excluded_or_promoted_influencer|Makes an influencer not promoted or excluded|influencerId|deleteSuccess true or false|
+
 
 
