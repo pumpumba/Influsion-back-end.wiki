@@ -31,7 +31,7 @@ This is how it can look once you have downloaded and installed everything:
 ## More commands
 * git clone  &lt;address&gt; - Clones down the project. Only has to be done once. 
 * git status – Look at what has been added for a commit. 
-* git add <filename> -Adds a file for commit.
+* git add &lt;filename&gt; -Adds a file for commit.
 * git add -u – Adds all the files you have changed for a commit. Does NOT include files you have created or removed. 
 * git commit – Commits the changes locally. 
 * git push – Uploads your local commits. 
