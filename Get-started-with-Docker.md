@@ -6,6 +6,7 @@ Start by downloading Docker through one of the links below. To find out which ve
 * [Mac OS Yosemite 10.10.3 or above](https://store.docker.com/editions/community/docker-ce-desktop-mac)
 * [Docker Toolbox for other Windows or OSX versions](https://docs.docker.com/toolbox/overview/)
 * [Other operating systems](https://store.docker.com/search?type=edition&offering=community)
+
 Make sure to choose a linux container environment during installation (standard). Everything else should also be left to standard settings. After installation you are good to go.
 ## Using Docker
 1. Start a terminal on your computer. If you are using Docker Toolbox, start the docker terminal included in the installation.
