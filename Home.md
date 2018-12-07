@@ -1,5 +1,5 @@
 # Welcome to the Influsion back-end wiki!
-All documentation will follow in english. All technical documentation of this project will be documented at GitHub. If necessary (mandatory for the TDDC88 course) the documentation will be transformed into word files, docs files or pdf.   
+All technical documentation of this project will be documented at GitHub and/or Google Drive. If necessary (mandatory for the TDDC88 course) the documentation will be transformed into word files, docs files or pdf.   
 
 ## General 
 This project is a part of the course TDDC88. For more informations concerning the project related work, see following links:
