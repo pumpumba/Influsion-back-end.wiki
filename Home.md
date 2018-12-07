@@ -9,7 +9,7 @@ This project is a part of the course TDDC88. For more informations concerning th
 ## For Developers
 * [Code standards](https://github.com/pumpumba/Influsion-back-end/wiki/Code-standards)
 * [Installation guide](https://github.com/pumpumba/Influsion-back-end/wiki/Installation-gudie)
-* [Getting started with Node machines](https://github.com/pumpumba/Influsion-back-end/wiki/Node-machines)
+* [Getting started with Node machines](https://github.com/pumpumba/Influsion-back-end/wiki/Get-started-with-Node-machines)
 * [Getting started with Git](https://github.com/pumpumba/Influsion-back-end/wiki/Get-started-with-Git)
 * [Getting started with Docker](https://github.com/pumpumba/Influsion-back-end/wiki/Get-started-with-Docker)
 * [Database Calls](https://github.com/pumpumba/Influsion-back-end/wiki/Database-Calls)
