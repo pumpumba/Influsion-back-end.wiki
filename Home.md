@@ -1,4 +1,4 @@
-# Welcome to Pumba wiki
+# Welcome to the Influsion-back-end wiki!
 All documentation will follow in english. All technical documentation of this project will be documented at GitHub. If necessary (mandatory for the TDDC88 course) the documentation will be transformed into word files, docs files or pdf.   
 
 ## General 
