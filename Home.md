@@ -10,7 +10,6 @@ This project is a part of the course TDDC88. For more informations concerning th
 * [Getting started with Aggregate Cloud component](https://github.com/pumpumba/Influsion-back-end/wiki/Aggregate-Cloud-Component)
 * [Code standards](https://github.com/pumpumba/Influsion-back-end/wiki/Code-standards)
 * [Database Calls](https://github.com/pumpumba/Influsion-back-end/wiki/Database-Calls)
-* [Database Tables](https://github.com/pumpumba/Influsion-back-end/wiki/Database-Tables)
 * [Getting started with Docker](https://github.com/pumpumba/Influsion-back-end/wiki/Get-started-with-Docker)
 * [Getting started with Git](https://github.com/pumpumba/Influsion-back-end/wiki/Get-started-with-Git)
 * [Instagram Cloud Components](https://github.com/pumpumba/Influsion-back-end/wiki/Instagram-Cloud-Component)
