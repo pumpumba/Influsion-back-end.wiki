@@ -16,7 +16,7 @@ The first time you use Git it might ask you to set some information such as your
 If you use the Windows 10 Linux Subsystem, make sure that you stand in a folder that is accessible by Windows.
 
 This is what it could look like after getting started:
-[Getting started MacOS](readme_files/Gettingstartedmac.png)
+[Getting started MacOS](https://raw.githubusercontent.com/pumpumba/Influsion-back-end/master/readme_files/Gettingstartedmac.png)
 [Getting started MacOS](https://github.com/pumpumba/Influsion-back-end/tree/master/readme_files)
 
 # Docker
