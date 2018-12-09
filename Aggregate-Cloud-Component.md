@@ -27,8 +27,8 @@ POST  /content request(http://40.127.101.155/aggregate/content):
 * **filterValue for update** = ['<'no input needed'>']
 * **filterValue for update platform accounts** = ['<'no input needed'>']
 * **Context** = “”, or can be whatever value you want, it wont do anything.
-* **Offset** = <insert your value here>, can also be left undefined
-* **Limit** = <insert your value here>, can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each influencer. 
+* **Offset** = ['<'insert your value here'>'], can also be left undefined
+* **Limit** = ['<'insert your value here'>'], can be 1, 3, 5 or 10 etc. Specifies how many tweets you want from each influencer. 
 
 # aggregate/content POST request with Postman
 1. Create a Request.
